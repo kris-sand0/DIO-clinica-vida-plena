@@ -1,0 +1,242 @@
+html, body {
+    margin: 0;
+}
+body {
+    background-color: #f1f1f1;
+    display: flex;
+    justify-content: center;
+}
+
+.wrapper {
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    margin: 0 auto;
+    background-color: aquamarine;
+}
+.main {
+    display: flex;
+    flex-flow: column;
+    width: 85%;
+    min-width: 0;
+}
+
+.menu {
+    width: 15%;
+    box-sizing: border-box;
+    background-color: #e4f1f1;
+    padding: 20px 15px;
+}
+
+.menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.menu li {
+    margin-bottom: 15px;
+}
+
+.menu a {
+    color: #075b5b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: #0b9999;
+    text-decoration: underline;
+}
+.header {
+    background-color: rgb(5, 108, 108);
+    min-height: 150px;
+}
+.content {
+    background-color: #ffffff;
+    min-height: 300px;
+    padding: 30px;
+    line-height: 1.6;
+    color: #333333;
+}
+.content h1,
+.content h2 {
+    color: #075b5b;
+}
+
+.content h1 {
+    margin-top: 0;
+}
+.footer {
+    background-color: rgb(99, 56, 240);
+    min-height: 150px;
+}
+
+.header img {
+    max-width: 100%;
+    max-height: 220px;
+    width: auto;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Tabela de horários */
+.content table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.content caption {
+    font-weight: bold;
+    color: #075b5b;
+    padding: 10px;
+}
+
+.content th,
+.content td {
+    border: 1px solid #cbdada;
+    padding: 12px;
+}
+
+.content thead th {
+    background-color: #075b5b;
+    color: #ffffff;
+}
+
+.content tbody th {
+    background-color: #e4f1f1;
+    color: #075b5b;
+    text-align: left;
+}
+
+.content tbody tr:nth-child(even) {
+    background-color: #f1f7f7;
+}
+
+.content tbody tr:hover {
+    background-color: #dceeee;
+}
+
+/* Formulário de contato */
+.content form {
+    max-width: 600px;
+    margin-top: 20px;
+}
+
+.content label {
+    display: block;
+    margin-bottom: 6px;
+    color: #075b5b;
+    font-weight: bold;
+}
+
+.content input,
+.content textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 18px;
+    border: 1px solid #cbdada;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+.content textarea {
+    resize: vertical;
+}
+
+.content input:focus,
+.content textarea:focus {
+    outline: none;
+    border-color: #0b9999;
+    box-shadow: 0 0 4px rgba(11, 153, 153, 0.3);
+}
+
+/* Botões */
+.content button {
+    padding: 11px 22px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+.content button[type="submit"] {
+    background-color: #075b5b;
+    color: white;
+}
+
+.content button[type="submit"]:hover {
+    background-color: #0b9999;
+}
+
+.content button[type="reset"] {
+    background-color: #e4f1f1;
+    color: #075b5b;
+}
+
+.content button[type="reset"]:hover {
+    background-color: #cbdada;
+}
+
+/* Rodapé */
+.footer {
+    background-color: #075b5b;
+    color: #ffffff;
+    min-height: 100px;
+    padding: 25px 20px;
+    box-sizing: border-box;
+    text-align: center;
+    line-height: 1.6;
+}
+
+/* Responsividade para celulares e tablets */
+@media (max-width: 768px) {
+    .wrapper {
+        flex-direction: column;
+    }
+
+    .menu,
+    .main {
+        width: 100%;
+    }
+
+    .menu ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .menu li {
+        margin-bottom: 0;
+    }
+
+    .content {
+        padding: 20px;
+    }
+
+    .header img {
+        max-height: 180px;
+    }
+
+    .content table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    .content form {
+        max-width: 100%;
+    }
+
+    .content iframe {
+        width: 100%;
+        max-width: 600px;
+    }
+}
